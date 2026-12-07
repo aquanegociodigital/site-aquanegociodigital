@@ -109,7 +109,14 @@ h3{font-size:18px;font-weight:600;color:#213F51;letter-spacing:-.01em;line-heigh
 .logos img{height:48px;max-width:170px;object-fit:contain}
 /* Perguntas */
 .perguntas details{border-top:1px solid #DCE7EE;padding:16px 0}
-.perguntas details:first-child{border-top:0;padding-top:0}
+.perguntas details:first-of-type{border-top:0;padding-top:0}
+.perguntas details{scroll-margin-top:130px}.perguntas{scroll-margin-top:110px}
+.perguntas details p .link{font-weight:600}
+.cta-grupo{margin-top:20px;padding-top:16px;border-top:1px solid #DCE7EE}
+.indice div{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.indice div a{border:1px solid #DCE7EE;background:#F5F9FB;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:#213F51;transition:border-color .2s}
+.indice div a:hover{border-color:#213F51}
+.autoria{margin-top:16px;font-size:13.5px;color:#7A909E}
 .perguntas summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:600;color:#213F51;font-size:16.5px}
 .perguntas summary::-webkit-details-marker{display:none}
 .perguntas summary::after{content:"+";color:#0B6BA3;font-size:22px;line-height:1}
